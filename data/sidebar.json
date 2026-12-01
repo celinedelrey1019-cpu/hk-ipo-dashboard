@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "activeSubscription": [
     {
       "key": "_stub_e5beaee5",
@@ -16,9 +16,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "明午截止",
+      "statusLabel": "今午截止",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     },
     {
       "key": "_stub_e8a281e8",
@@ -35,9 +35,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "2日後截止",
+      "statusLabel": "明午截止",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     },
     {
       "key": "_stub_e8b29de6",
@@ -54,9 +54,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "2日後截止",
+      "statusLabel": "明午截止",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     },
     {
       "key": "_stub_e985b7e8",
@@ -73,9 +73,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "3日後截止",
+      "statusLabel": "2日後截止",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     }
   ],
   "hearingPassed": [
@@ -96,45 +96,7 @@
       "mktCapNote": "",
       "statusLabel": "最新派息公布",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
-    },
-    {
-      "key": "_stub_e98791e6",
-      "name": "金潯資源",
-      "ticker": "03636.HK",
-      "aShare": "",
-      "sector": "",
-      "phase": "pipeline",
-      "hearingDate": "",
-      "subStart": "",
-      "subEnd": "",
-      "listingDate": "2026-01-09",
-      "ipoLow": null,
-      "ipoHigh": null,
-      "ipoPrice": null,
-      "mktCapNote": "",
-      "statusLabel": "今日派送",
-      "source": "etnet",
-      "sourceDate": "2026-11-30"
-    },
-    {
-      "key": "_stub_e69687e9",
-      "name": "文遠知行－Ｗ",
-      "ticker": "00800.HK",
-      "aShare": "",
-      "sector": "",
-      "phase": "pipeline",
-      "hearingDate": "",
-      "subStart": "",
-      "subEnd": "",
-      "listingDate": "2025-11-06",
-      "ipoLow": null,
-      "ipoHigh": null,
-      "ipoPrice": null,
-      "mktCapNote": "",
-      "statusLabel": "最新業績公布",
-      "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     },
     {
       "key": "_stub_e98791e8",
@@ -153,7 +115,7 @@
       "mktCapNote": "",
       "statusLabel": "最新派息公布",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     },
     {
       "key": "_stub_e7a98ee9",
@@ -172,7 +134,7 @@
       "mktCapNote": "",
       "statusLabel": "最新派息公布",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     },
     {
       "key": "_stub_e5b08fe8",
@@ -189,9 +151,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "2日後除淨",
+      "statusLabel": "1日後除淨",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     },
     {
       "key": "_stub_e694bfe5",
@@ -210,7 +172,7 @@
       "mktCapNote": "",
       "statusLabel": "政府債券",
       "source": "etnet",
-      "sourceDate": "2026-11-30"
+      "sourceDate": "2026-12-02"
     }
   ],
   "archived": [
