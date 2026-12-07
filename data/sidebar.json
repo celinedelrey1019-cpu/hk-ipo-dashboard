@@ -1,25 +1,45 @@
 {
-  "lastUpdated": "2026-12-04",
-  "activeSubscription": [],
+  "lastUpdated": "2026-12-07",
+  "activeSubscription": [
+    {
+      "key": "_stub_e59da6e5",
+      "name": "坦博爾",
+      "ticker": "02437.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-15",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
+      "statusLabel": "3日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-07"
+    }
+  ],
   "hearingPassed": [
     {
-      "key": "_stub_e98791e8",
-      "name": "金葉國際集團",
-      "ticker": "08549.HK",
+      "key": "_stub_e9be8de8",
+      "name": "龍豐集團",
+      "ticker": "02290.HK",
       "aShare": "",
       "sector": "",
       "phase": "pipeline",
       "hearingDate": "",
       "subStart": "",
       "subEnd": "",
-      "listingDate": "2025-10-10",
+      "listingDate": "2026-06-05",
       "ipoLow": null,
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "最新業績公布",
+      "statusLabel": "3日後除淨",
       "source": "etnet",
-      "sourceDate": "2026-12-04"
+      "sourceDate": "2026-12-07"
     },
     {
       "key": "_stub_e694bfe5",
@@ -36,9 +56,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "政府債券",
+      "statusLabel": "最新派息公布政府債券",
       "source": "etnet",
-      "sourceDate": "2026-12-04"
+      "sourceDate": "2026-12-07"
     }
   ],
   "archived": [
