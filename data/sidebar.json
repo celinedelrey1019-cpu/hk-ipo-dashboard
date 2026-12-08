@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "activeSubscription": [
     {
       "key": "_stub_e59da6e5",
@@ -16,9 +16,28 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
+      "statusLabel": "2日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-08"
+    },
+    {
+      "key": "_stub_e4bf9de6",
+      "name": "保濟元和ＴＣＭ",
+      "ticker": "07682.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-16",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
       "statusLabel": "3日後截止",
       "source": "etnet",
-      "sourceDate": "2026-12-07"
+      "sourceDate": "2026-12-08"
     }
   ],
   "hearingPassed": [
@@ -37,9 +56,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "3日後除淨",
+      "statusLabel": "2日後除淨",
       "source": "etnet",
-      "sourceDate": "2026-12-07"
+      "sourceDate": "2026-12-08"
     },
     {
       "key": "_stub_e694bfe5",
@@ -58,7 +77,7 @@
       "mktCapNote": "",
       "statusLabel": "最新派息公布政府債券",
       "source": "etnet",
-      "sourceDate": "2026-12-07"
+      "sourceDate": "2026-12-08"
     }
   ],
   "archived": [
