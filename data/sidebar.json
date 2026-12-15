@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-16",
   "activeSubscription": [
     {
       "key": "_stub_e699b6e5",
@@ -16,9 +16,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "明午截止",
+      "statusLabel": "今午截止",
       "source": "etnet",
-      "sourceDate": "2026-12-15"
+      "sourceDate": "2026-12-16"
     }
   ],
   "hearingPassed": [
@@ -37,9 +37,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "3日後除淨",
+      "statusLabel": "2日後除淨",
       "source": "etnet",
-      "sourceDate": "2026-12-15"
+      "sourceDate": "2026-12-16"
     },
     {
       "key": "_stub_e9b3b4e9",
@@ -58,26 +58,7 @@
       "mktCapNote": "",
       "statusLabel": "最新派息公布",
       "source": "etnet",
-      "sourceDate": "2026-12-15"
-    },
-    {
-      "key": "_stub_e5b08fe8",
-      "name": "小菜園",
-      "ticker": "00999.HK",
-      "aShare": "",
-      "sector": "",
-      "phase": "pipeline",
-      "hearingDate": "",
-      "subStart": "",
-      "subEnd": "",
-      "listingDate": "2024-12-20",
-      "ipoLow": null,
-      "ipoHigh": null,
-      "ipoPrice": null,
-      "mktCapNote": "",
-      "statusLabel": "今日派送",
-      "source": "etnet",
-      "sourceDate": "2026-12-15"
+      "sourceDate": "2026-12-16"
     },
     {
       "key": "_stub_e694bfe5",
@@ -96,7 +77,7 @@
       "mktCapNote": "",
       "statusLabel": "政府債券",
       "source": "etnet",
-      "sourceDate": "2026-12-15"
+      "sourceDate": "2026-12-16"
     }
   ],
   "archived": [
