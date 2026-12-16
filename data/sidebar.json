@@ -1,26 +1,6 @@
 {
   "lastUpdated": "2026-12-16",
-  "activeSubscription": [
-    {
-      "key": "_stub_e699b6e5",
-      "name": "晶存科技",
-      "ticker": "06800.HK",
-      "aShare": "",
-      "sector": "",
-      "phase": "subscribe",
-      "hearingDate": "",
-      "subStart": "",
-      "subEnd": "",
-      "listingDate": "2026-12-18",
-      "ipoLow": null,
-      "ipoHigh": null,
-      "ipoPrice": null,
-      "mktCapNote": "",
-      "statusLabel": "今午截止",
-      "source": "etnet",
-      "sourceDate": "2026-12-16"
-    }
-  ],
+  "activeSubscription": [],
   "hearingPassed": [
     {
       "key": "_stub_e6809de6",
@@ -37,7 +17,7 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "2日後除淨",
+      "statusLabel": "1日後除淨",
       "source": "etnet",
       "sourceDate": "2026-12-16"
     },
