@@ -1,45 +1,7 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "activeSubscription": [],
   "hearingPassed": [
-    {
-      "key": "_stub_e6809de6",
-      "name": "思格新能",
-      "ticker": "06656.HK",
-      "aShare": "",
-      "sector": "",
-      "phase": "pipeline",
-      "hearingDate": "",
-      "subStart": "",
-      "subEnd": "",
-      "listingDate": "2026-04-16",
-      "ipoLow": null,
-      "ipoHigh": null,
-      "ipoPrice": null,
-      "mktCapNote": "",
-      "statusLabel": "1日後除淨",
-      "source": "etnet",
-      "sourceDate": "2026-12-16"
-    },
-    {
-      "key": "_stub_e9b3b4e9",
-      "name": "鳴鳴很忙",
-      "ticker": "01768.HK",
-      "aShare": "",
-      "sector": "",
-      "phase": "pipeline",
-      "hearingDate": "",
-      "subStart": "",
-      "subEnd": "",
-      "listingDate": "2026-01-28",
-      "ipoLow": null,
-      "ipoHigh": null,
-      "ipoPrice": null,
-      "mktCapNote": "",
-      "statusLabel": "最新派息公布",
-      "source": "etnet",
-      "sourceDate": "2026-12-16"
-    },
     {
       "key": "_stub_e694bfe5",
       "name": "政府基債二七一二",
@@ -57,7 +19,7 @@
       "mktCapNote": "",
       "statusLabel": "政府債券",
       "source": "etnet",
-      "sourceDate": "2026-12-16"
+      "sourceDate": "2026-12-17"
     }
   ],
   "archived": [
