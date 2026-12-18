@@ -1,6 +1,45 @@
 {
-  "lastUpdated": "2026-12-17",
-  "activeSubscription": [],
+  "lastUpdated": "2026-12-18",
+  "activeSubscription": [
+    {
+      "key": "_stub_e69886e4",
+      "name": "昆侖新材",
+      "ticker": "03917.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-29",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
+      "statusLabel": "5日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-18"
+    },
+    {
+      "key": "_stub_e791a4e8",
+      "name": "瑤芯微",
+      "ticker": "09875.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-29",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
+      "statusLabel": "5日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-18"
+    }
+  ],
   "hearingPassed": [
     {
       "key": "_stub_e694bfe5",
@@ -19,7 +58,7 @@
       "mktCapNote": "",
       "statusLabel": "政府債券",
       "source": "etnet",
-      "sourceDate": "2026-12-17"
+      "sourceDate": "2026-12-18"
     }
   ],
   "archived": [
