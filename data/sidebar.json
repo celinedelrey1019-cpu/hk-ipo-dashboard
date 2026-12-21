@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-21",
   "activeSubscription": [
     {
       "key": "_stub_e69886e4",
@@ -16,9 +16,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "5日後截止",
+      "statusLabel": "2日後截止",
       "source": "etnet",
-      "sourceDate": "2026-12-18"
+      "sourceDate": "2026-12-21"
     },
     {
       "key": "_stub_e791a4e8",
@@ -35,30 +35,106 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "5日後截止",
+      "statusLabel": "2日後截止",
       "source": "etnet",
-      "sourceDate": "2026-12-18"
+      "sourceDate": "2026-12-21"
+    },
+    {
+      "key": "_stub_e7b2bee5",
+      "name": "精實測控",
+      "ticker": "03257.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-30",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
+      "statusLabel": "3日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-21"
+    },
+    {
+      "key": "_stub_e584aae8",
+      "name": "優艾智合機器人",
+      "ticker": "03671.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-30",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
+      "statusLabel": "3日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-21"
+    },
+    {
+      "key": "_stub_e69ba6e8",
+      "name": "曦華科技",
+      "ticker": "06155.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-30",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
+      "statusLabel": "3日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-21"
+    },
+    {
+      "key": "_stub_e88aafe5",
+      "name": "芯天下",
+      "ticker": "06678.HK",
+      "aShare": "",
+      "sector": "",
+      "phase": "subscribe",
+      "hearingDate": "",
+      "subStart": "",
+      "subEnd": "",
+      "listingDate": "2026-12-30",
+      "ipoLow": null,
+      "ipoHigh": null,
+      "ipoPrice": null,
+      "mktCapNote": "",
+      "statusLabel": "3日後截止",
+      "source": "etnet",
+      "sourceDate": "2026-12-21"
     }
   ],
   "hearingPassed": [
     {
-      "key": "_stub_e694bfe5",
-      "name": "政府基債二七一二",
-      "ticker": "04286.HK",
+      "key": "_stub_e58fa4e8",
+      "name": "古茗",
+      "ticker": "01364.HK",
       "aShare": "",
       "sector": "",
       "phase": "pipeline",
       "hearingDate": "",
       "subStart": "",
       "subEnd": "",
-      "listingDate": "2024-12-18",
+      "listingDate": "2025-02-12",
       "ipoLow": null,
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "政府債券",
+      "statusLabel": "今日派送",
       "source": "etnet",
-      "sourceDate": "2026-12-18"
+      "sourceDate": "2026-12-21"
     }
   ],
   "archived": [
