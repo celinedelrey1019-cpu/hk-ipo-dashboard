@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "activeSubscription": [
     {
       "key": "_stub_e69886e4",
@@ -16,9 +16,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "2日後截止",
+      "statusLabel": "明午截止",
       "source": "etnet",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     },
     {
       "key": "_stub_e791a4e8",
@@ -35,9 +35,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "2日後截止",
+      "statusLabel": "明午截止",
       "source": "etnet",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     },
     {
       "key": "_stub_e7b2bee5",
@@ -54,9 +54,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "3日後截止",
+      "statusLabel": "2日後截止",
       "source": "etnet",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     },
     {
       "key": "_stub_e584aae8",
@@ -73,9 +73,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "3日後截止",
+      "statusLabel": "2日後截止",
       "source": "etnet",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     },
     {
       "key": "_stub_e69ba6e8",
@@ -92,9 +92,9 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "3日後截止",
+      "statusLabel": "2日後截止",
       "source": "etnet",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     },
     {
       "key": "_stub_e88aafe5",
@@ -111,30 +111,30 @@
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "3日後截止",
+      "statusLabel": "2日後截止",
       "source": "etnet",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     }
   ],
   "hearingPassed": [
     {
-      "key": "_stub_e58fa4e8",
-      "name": "古茗",
-      "ticker": "01364.HK",
+      "key": "_stub_e58b9de5",
+      "name": "勝宏科技",
+      "ticker": "02476.HK",
       "aShare": "",
       "sector": "",
       "phase": "pipeline",
       "hearingDate": "",
       "subStart": "",
       "subEnd": "",
-      "listingDate": "2025-02-12",
+      "listingDate": "2026-04-21",
       "ipoLow": null,
       "ipoHigh": null,
       "ipoPrice": null,
       "mktCapNote": "",
-      "statusLabel": "今日派送",
+      "statusLabel": "7日後除淨",
       "source": "etnet",
-      "sourceDate": "2026-12-21"
+      "sourceDate": "2026-12-22"
     }
   ],
   "archived": [
